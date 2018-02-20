@@ -1,5 +1,5 @@
 # SW Requirement Spec
-## 1. INTRODUCTION
+## 1. Intro
 A client to analyze cryptocurrency info posted on Twitter.
 
 ### 1.1 Purpose
@@ -11,14 +11,14 @@ For people who invests or plan to invest in crypto.
 ### 1.3 Definitions, Acronyms, and Abbreviations
 API: Application Programming Interface
 
-## 2. THE GENERAL DESCRIPTION
+## 2. Description
 ### 2.1 Product Perspective
 Open source web app based on regions and currencies.
 
 ### 2.2 Product Functions
 Functions as an analyzer to make investment predictions.
 
-## 3. THE SPECIFIC REQUIREMENTS
+## 3. The Reqs
 ### 3.1 Functional Requirements
 ### 3.1.1 Introduction
 Should:

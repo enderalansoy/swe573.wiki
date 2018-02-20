@@ -23,8 +23,8 @@ Functions as an analyzer to make investment predictions.
 ### 3.1.1 Introduction
 Should:
 - Get correct data from Twitter
-- Should make correct predictions using an appropriate ML algorithm.
-- Should be able to filter out spam
+- Make correct predictions using an appropriate ML algorithm.
+- Be able to filter out spam
 
 ### 3.1.2 Inputs
 - User input for currency selections.

@@ -22,9 +22,11 @@ Functions as an analyzer to make investment predictions.
 ### 3.1 Functional Requirements
 ### 3.1.1 Introduction
 Should:
-- Get correct data from Twitter
+- Get inputs (below) from User.
+- Get correct data from Twitter.
 - Make correct predictions using an appropriate ML algorithm.
-- Be able to filter out spam
+- Be able to filter out spam.
+- Should be able to present outputs (below) to User.
 
 ### 3.1.2 Inputs
 - User input for currency selections.
@@ -32,6 +34,7 @@ Should:
 
 ### 3.1.3 Outputs
 - Possible price jumps/decreases expected for selected currencies.
+- Investment suggestions.
 
 ### 3.1.4 Security Considerations
 - Users should be able to store their exchange API keys securely.

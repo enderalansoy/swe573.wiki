@@ -1,4 +1,4 @@
-# SOFTWARE REQUIREMENT SPECIFICATION
+# SW Requirement Spec
 ## 1. INTRODUCTION
 A client to analyze cryptocurrency info posted on Twitter.
 

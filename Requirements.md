@@ -35,6 +35,7 @@ Should:
 ### 3.1.3 Outputs
 - Possible price jumps/decreases expected for selected currencies.
 - Investment suggestions.
+- Buy/Sell based on strong suggestions.
 
 ### 3.1.4 Security Considerations
 - Users should be able to store their exchange API keys securely.

@@ -1,0 +1,21 @@
+# Scenario 1
+## Explore trends
+
+Person 1 is has casual interest in cryptocurrencies and would like to learn more about the recent trends (up/down) movements before investing some of his savings on them.
+
+# Scenario 2
+## Investment advice
+
+Joe has some degree of knowledge in crypto but he would like to get alerts when would be the best time to invest in a specific coin.
+1. Joe goes to the alert tab.
+2. Joe sees an empty listview and a + button.
+3. Joe chooses 4 different coins that it would like to get alerts of.
+4. Joe chooses "activate alerts".
+5. Joe closes the application and forgets everything about crypto.
+6. Joe's phone receives a notification about the 2nd Boun it chose which says 'It could be a good time to buy Coin 2 now.'
+7. Joe logs in to his exchange and buys more of that coin.
+
+# Scenario 3
+## Auto-buy 
+
+Person 3 has already expanded his crypto arsenal and made some investments on various coins. However he does not have the time to buy/sell all the different coins he invests to take profits.

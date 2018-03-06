@@ -18,4 +18,11 @@ Joe has some degree of knowledge in crypto but he would like to get alerts when 
 # Scenario 3
 ## Auto-buy 
 
-Person 3 has already expanded his crypto arsenal and made some investments on various coins. However he does not have the time to buy/sell all the different coins he invests to take profits.
+Al has already expanded his crypto arsenal and made some investments on various coins. However he does not have the time to buy/sell all the different coins he invests to take profits.
+1. Al goes to the Add API menu.
+2. Al enters his exchange API codes to the screen with textboxes.
+3. Al then enters to Autobuy tab, he is very cautious as he is informed that this is an experimental feature.
+4. Al sees a page with a coin picker, and selects the coin he wants to autobuy/sell.
+5. Al also enters the max amount of investment (in BTC of USD) he would like the make on that coin.
+6. Al closes the app, the app detects upwards/downwards movements on that coin and buys/sells the coin when appropriate.
+7. Al sees a notification that says the coins have been exchanged.

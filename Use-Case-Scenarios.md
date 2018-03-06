@@ -3,6 +3,12 @@
 
 Person 1 is has casual interest in cryptocurrencies and would like to learn more about the recent trends (up/down) movements before investing some of his savings on them.
 
+1. Abe goes to the explore tab.
+2. Abe sees a list with green and red cells.
+3. Abe sees which coins are on a good trend in terms of tweets.
+4. Abe clicks to one of the coins and can see the recent tweets and a color which indicates the positivity of the tweet.
+5. Abe now has an idea how public adversity affects the price of a coin.
+
 # Scenario 2
 ## Investment advice
 
